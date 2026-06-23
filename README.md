@@ -122,7 +122,7 @@ const martil = {
 ## 🎓 Education & Certifications
 
 - 🎓 **B.S. — Systems Analysis & Development** · UNIP *(Completed)*
-- 🎓 **Post-grad — Specialist FullStack ** · Descomplica *(Completed)*
+- 🎓 **Post-grad — Specialist FullStack** · Descomplica *(Completed)*
 - 🎓 **MBA — Full Stack + Mobile + Backend** · Rocketseat *(Completed, 84/100 pts, React, NestJS, DDD, React Native)*
 - 🎓 **MBA — AI, Data Science & Big Data** · PUCRS *(2026–2027, in progress)*
 - 🎓 **Post-grad — Applied AI Engineering** · UNIPDS *(Module 1: 10/10, TensorFlow, Fine-tuning, MCP)*
