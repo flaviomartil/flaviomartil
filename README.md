@@ -126,8 +126,7 @@ const martil = {
 - 🎓 **MBA — Full Stack + Mobile + Backend** · Rocketseat *(Completed, 84/100 pts, React, NestJS, DDD, React Native)*
 - 🎓 **MBA — AI, Data Science & Big Data** · PUCRS *(2026–2027, in progress)*
 - 🎓 **Post-grad — Applied AI Engineering** · UNIPDS *(Module 1: 10/10, TensorFlow, Fine-tuning, MCP)*
-
-- - 🎓 **Post-grad — Cloud Computing Projects** · Descomplica *(in progress)*
+- 🎓 **Post-grad — Cloud Computing Projects** · Descomplica *(in progress)*
 - 📜 **Datadog Foundation** Certified
 - 📜 **25+ certifications** in TypeScript, React, Node.js, NestJS, React Native, Clean Architecture
 
