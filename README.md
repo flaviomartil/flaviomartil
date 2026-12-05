@@ -27,9 +27,9 @@
 
 ## About
 
-I'm **Flávio Martil**, a full stack developer with **10+ years of experience** building web applications, APIs, and mobile products. My current focus is **AI agents, Model Context Protocol (MCP), and LLM integrations**.
+I'm **Flávio Martil**, a full stack developer with **10+ years of experience** building web applications, APIs, and mobile products. My current focus is **AI coding harnesses, multi-agent orchestration, Claude Code mods, Model Context Protocol (MCP), and LLM integrations**.
 
-My work spans TypeScript, React, Node.js, PHP, and Python: from multi-tenant SaaS applications to tools that connect coding agents with browsers, persistent memory, and external services.
+My work spans TypeScript, Rust, React, Node.js, Python, and PHP: from multi-tenant SaaS applications to developer tooling that routes coding agents across models, manages accounts and rate limits, and connects assistants with browsers, persistent memory, and external services.
 
 ## AI engineering
 
@@ -41,17 +41,21 @@ My work spans TypeScript, React, Node.js, PHP, and Python: from multi-tenant Saa
 <details>
 <summary><strong>Explore capabilities in text</strong></summary>
 
+### Multi-harness orchestration & Claude Code mods
+
+In-process plugins, selective loopback proxies, semantic triage, and autonomous loops that extend Claude Code, Codex, Gemini CLI, and OpenCode without modifying upstream binaries.
+
 ### MCP servers & clients
 
 Tools that connect AI assistants with browser automation, external services, and application workflows through the Model Context Protocol.
 
 ### Multi-agent systems
 
-Shared persistent memory between coding agents, with SQLite FTS5, synchronization, and orchestration workflows.
+Shared persistent memory between coding agents, 4-tier routing with live quota failover, SQLite FTS5 indexing, and blind critic verification workflows.
 
 ### LLM integrations
 
-Application integrations with Claude, OpenAI models, Gemini, and AWS Bedrock, including tool access and retrieval workflows.
+Application integrations with Claude, OpenAI models, Gemini, and AWS Bedrock, including tool access, structured routing, and retrieval workflows.
 
 ### Computer vision & video
 
@@ -70,41 +74,85 @@ TensorFlow and LSTM experiments, forecasting, data processing, and automated rep
 ## Featured projects
 
 <p align="center">
-<img width="1572" height="1001" alt="image" src="https://github.com/user-attachments/assets/a8c8ea48-3914-4b57-9ed9-b7be6bef4245" />
+<img width="1572" height="1001" alt="Featured Projects - herdr-jev, personal-pin, auto-retry, skillmine, and codeflow" src="assets/featured-projects.png" />
 </p>
 
-**[dev-browser ↗](https://github.com/flaviomartil/dev-browser)** · Browser automation with MCP.
+### Spotlight: [herdr-jev ↗](https://github.com/flaviomartil/herdr-jev)
 
-**[token-cost-calc ↗](https://github.com/flaviomartil/token-cost-calc)** · LLM cost estimates with BRL/USD conversion.
+**Your everyday decision ally across AI coding harnesses** - ~250ms semantic triage, automatic 4-tier and cross-harness delegation across Claude Code, Codex, Antigravity, Kimi, and OpenCode, live quota failover, daily model auto-sync, silent safety guardrails, and an always-visible calm `/jev` docked side pane & Herdr Radar HUD.
 
-**[claude-mem-opencode ↗](https://github.com/flaviomartil/claude-mem-opencode)** · Shared memory between coding agents.
+<p align="center">
+  <a href="https://github.com/flaviomartil/herdr-jev">
+    <img width="760" alt="Herdr-Jev docked /jev side pane in Claude Code" src="https://raw.githubusercontent.com/flaviomartil/herdr-jev/main/docs/screenshots/claude-jev-pane.png" />
+  </a>
+</p>
 
-**[claude-code-toast ↗](https://github.com/flaviomartil/claude-code-toast)** · Windows notifications for Claude Code in WSL2.
+**[personal-pin ↗](https://github.com/flaviomartil/personal-pin)** · Claude Code mod that pins Artifacts (`/artifacts`) and Remote Control (`/rc`) to your personal account while keeping inference on your active work or client session — plus optional custom inference endpoints without breaking `/rc`.
 
-**Marketplace** · [API ↗](https://github.com/flaviomartil/marketplace_api) · [Mobile ↗](https://github.com/flaviomartil/marketplace_mobile) · An MBA project using Node.js and React Native.
+**[auto-retry ↗](https://github.com/flaviomartil/auto-retry)** · Claude Code mod that waits out rate limits, exhausted usage windows, API overload, and server errors with a live countdown pane, then automatically resumes the main conversation and subagents.
 
-**Video analysis pipeline** · Private application for AI-assisted commercial compliance checks.
+**[skillmine ↗](https://github.com/flaviomartil/skillmine)** · Mines coding-agent sessions (Claude Code, Codex, Kimi, OpenCode, Antigravity) into reusable skills, runbooks, and agents with one-command undo.
+
+**[codeflow ↗](https://github.com/flaviomartil/codeflow)** · Claude Code mod for per-turn telemetry, 30-day spend tracking by project/model/subagent, and opt-in context reduction.
+
+**[ralph-jev-gauntlet ↗](https://github.com/flaviomartil/ralph-jev-gauntlet)** · **[ralph-jev ↗](https://github.com/flaviomartil/ralph-jev)** · Autonomous Rust agent loops gated by a TypeSafe Jev completion judge and blind critic agent.
+
+**[token-skein ↗](https://github.com/flaviomartil/token-skein)** · Token-efficiency proxy for Codex/OpenAI Responses API with recoverable storage, MCP server, visual compaction, and effort routing.
+
+**[estrato ↗](https://github.com/flaviomartil/estrato)** · Self-contained offline HTML architecture atlases with interactive maps, guided journeys, and SHA-256 verified code evidence.
+
+**[claude-code-toast ↗](https://github.com/flaviomartil/claude-code-toast)** · Custom Windows glassmorphism toast notifications for Claude Code running in WSL2.
 
 <details>
 <summary><strong>Project details, technologies &amp; attribution</strong></summary>
 
-### [dev-browser](https://github.com/flaviomartil/dev-browser)
+### [herdr-jev](https://github.com/flaviomartil/herdr-jev)
 
-Browser automation for Claude Code across Opera GX, Chrome, and Edge. Extends [Sawyer Hood's dev-browser](https://github.com/SawyerHood/dev-browser) with a dedicated MCP server, side panel, and tab management.
+Semantic triage, 4-tier model matrix (`Advisor`, `Reviewer`, `Implementer`, `Bulk`), cross-harness pinning, live quota failover, daily model auto-sync, safety guardrails, and docked `/jev` + Herdr Radar side panes for Claude Code, Codex, Antigravity, Kimi, and OpenCode.
 
-**Built with:** TypeScript, CDP, MCP, WebSocket.
+**Built with:** TypeScript, Bun, Node.js, Multi-Agent Triad Orchestration.
 
-### [token-cost-calc](https://github.com/flaviomartil/token-cost-calc)
+### [personal-pin](https://github.com/flaviomartil/personal-pin)
 
-A web interface for estimating LLM token and API costs, with BRL/USD conversion.
+Claude Code mod combining in-process hooks with a selective local proxy (`127.0.0.1:43118`) so work sessions use client/work quota for inference while Artifacts and Remote Control stay consolidated on your personal account. Supports custom Anthropic-compatible endpoints without hiding `/rc`.
 
-**Built with:** Next.js, TypeScript, Tailwind CSS.
+**Built with:** JavaScript, Claude Code Mod API, Local HTTPS Proxy.
 
-### [claude-mem-opencode](https://github.com/flaviomartil/claude-mem-opencode)
+### [auto-retry](https://github.com/flaviomartil/auto-retry)
 
-Shared persistent memory between Claude Code and OpenCode.
+Claude Code mod that classifies transient rate-limit, usage-window, overload, and server errors (never retrying fatal billing or auth failures), displays a live countdown in the prompt row and docked pane, and resumes both the main conversation and stopped subagents automatically.
 
-**Built with:** TypeScript, Bun, SQLite FTS5.
+**Built with:** TypeScript, Claude Code Mod API, React/Ink UI Hooks.
+
+### [skillmine](https://github.com/flaviomartil/skillmine)
+
+Watches live Claude Code sessions and batch-reads past sessions from Claude Code, Codex CLI, Kimi CLI, OpenCode, and Antigravity to extract reusable skills, runbooks, and agent definitions with full provenance and one-command undo.
+
+**Built with:** TypeScript, Bun, Claude Code Mod API.
+
+### [codeflow](https://github.com/flaviomartil/codeflow)
+
+Per-turn telemetry mod for Claude Code recording duration, requests, tool calls, tokens, and spend across 30 days, with side-by-side session comparisons and opt-in context reduction.
+
+**Built with:** TypeScript, Claude Code Mod API, SQLite.
+
+### [ralph-jev-gauntlet](https://github.com/flaviomartil/ralph-jev-gauntlet) & [ralph-jev](https://github.com/flaviomartil/ralph-jev)
+
+Autonomous Ralph-style coding loops written in Rust where completion is gated by a TypeSafe Jev judge and (in Gauntlet) a blind critic agent comparing the result against requirements.
+
+**Built with:** Rust, TypeSafe Jev, Multi-Agent Loop.
+
+### [token-skein](https://github.com/flaviomartil/token-skein)
+
+Local context-economy gateway for Codex and Responses API workflows featuring recoverable artifact storage, an MCP server, opt-in visual compaction, and effort routing.
+
+**Built with:** TypeScript, MCP, Responses API Proxy.
+
+### [estrato](https://github.com/flaviomartil/estrato)
+
+Zero-runtime-dependency CLI that turns a repository into a single offline, unbranded HTML architecture atlas with five map types, guided journeys, and SHA-256 verified source line references.
+
+**Built with:** Node.js, SVG Layout Engine, Agent Skills.
 
 ### [claude-code-toast](https://github.com/flaviomartil/claude-code-toast)
 
@@ -112,36 +160,70 @@ Custom Windows notifications for Claude Code running in WSL2, with a glass-style
 
 **Built with:** PowerShell, WinForms, DWM, WSL2.
 
-### Marketplace
+</details>
 
-A REST API and mobile application developed as an MBA project, connecting a Node.js backend with a React Native client.
+<details>
+<summary><strong>More projects &amp; private applications</strong></summary>
 
-**Built with:** Node.js, Prisma, React Native, Expo.
+### [omarchy-to-windows](https://github.com/flaviomartil/omarchy-to-windows)
 
-[API repository ↗](https://github.com/flaviomartil/marketplace_api) · [Mobile repository ↗](https://github.com/flaviomartil/marketplace_mobile)
+Windows 11 inspired dark desktop bundle for Omarchy with floating windows, bottom taskbar, mouse controls, and Snap Layouts.
+
+**Built with:** Python, QML, Hyprland / Wayland.
+
+### [lab-switch](https://github.com/flaviomartil/lab-switch)
+
+Side-by-side A/B lab for Claude Code running two isolated terminals on the same prompt to compare tokens, time, model, tool calls, errors, and live previews.
+
+**Built with:** JavaScript, Node.js, PTY.
+
+### [reposhelf](https://github.com/flaviomartil/reposhelf)
+
+Local-first Manifest V3 browser extension for Chrome and Edge to save GitHub discoveries into collections with tags, search, and notes — no account, no token, no build step.
+
+**Built with:** JavaScript, Chrome Extensions MV3.
+
+### [tenantkit](https://github.com/flaviomartil/tenantkit)
+
+Framework-agnostic tenant context for Node.js built on `AsyncLocalStorage`, with an optional Mongoose adapter enforcing fail-closed row-level isolation.
+
+**Built with:** TypeScript, Node.js, Mongoose.
+
+### [herdr-waha](https://github.com/flaviomartil/herdr-waha)
+
+Zero-dependency Python bridge for controlling local Herdr agents from an authorized WhatsApp chat via ZapForge or WAHA with HMAC-SHA512 verification.
+
+**Built with:** Python, WAHA / ZapForge, Herdr CLI.
+
+### [repo-hygiene-reorg](https://github.com/flaviomartil/repo-hygiene-reorg) & [io-guard](https://github.com/flaviomartil/io-guard)
+
+Repository hygiene audit/cleanup tooling (`git-filter-repo` workflow + read-only auditor) and an in-process IO sanitizer/guardrail mod for Claude Code and AI Harness.
+
+**Built with:** Python, TypeScript, Bun.
+
+### [dev-browser](https://github.com/flaviomartil/dev-browser)
+
+Browser automation for Claude Code across Opera GX, Chrome, and Edge. Extends [Sawyer Hood's dev-browser](https://github.com/SawyerHood/dev-browser) with a dedicated MCP server, side panel, and tab management.
+
+**Built with:** TypeScript, CDP, MCP, WebSocket.
+
+### [opencode-mem](https://github.com/flaviomartil/opencode-mem)
+
+Shared persistent memory plugin for OpenCode reading and writing directly to the `claude-mem.db` SQLite database used by Claude Code.
+
+**Built with:** TypeScript, Bun, SQLite.
+
+### [token-cost-calc](https://github.com/flaviomartil/token-cost-calc)
+
+A web interface for estimating LLM token and API costs, with BRL/USD conversion.
+
+**Built with:** Next.js, TypeScript, Tailwind CSS.
 
 ### Video analysis pipeline · Private
 
 Video processing and AI-assisted commercial compliance checks. Source code is not public.
 
 **Built with:** Python, FFmpeg, AWS Rekognition.
-
-</details>
-
-<details>
-<summary><strong>More projects &amp; private applications</strong></summary>
-
-### [token-skein](https://github.com/flaviomartil/token-skein)
-
-Token-efficiency proxy for Codex and Responses API workflows, with recoverable storage, an MCP interface, optional visual compaction, and effort routing.
-
-**Built with:** TypeScript, MCP, API proxy.
-
-### [tenantkit](https://github.com/flaviomartil/tenantkit)
-
-Framework-agnostic tenant context for Node.js, with an optional Mongoose adapter that scopes queries and rejects scoped operations without a tenant.
-
-**Built with:** TypeScript, Node.js, Mongoose.
 
 ### Fiscal document SaaS · Private
 
@@ -175,7 +257,7 @@ AI-assisted student support with vector search and automated tests.
 React, Next.js, Astro, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Sass, React Native, Expo.
 
 **Backend**  
-Node.js, NestJS, Express, PHP, Laravel, REST APIs.
+Node.js, NestJS, Express, Rust, PHP, Laravel, REST APIs.
 
 **Data**  
 PostgreSQL, MySQL, MongoDB, Redis, Prisma, SQLite FTS5, pgvector.
