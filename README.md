@@ -265,8 +265,8 @@ PostgreSQL, MySQL, MongoDB, Redis, Prisma, SQLite FTS5, pgvector.
 **AI & automation**  
 Python, Claude API, OpenAI API, Gemini, AWS Bedrock, MCP, n8n.
 
-**ML & video**  
-TensorFlow, LSTM experiments, FFmpeg, AWS Rekognition.
+**ML, GPU inference & video**  
+AMD ROCm, HIP, TensorFlow, LSTM experiments, FFmpeg, AWS Rekognition.
 
 **Infrastructure & developer tools**  
 Docker, Kubernetes, AWS, Linux, Git, Postman, VS Code, Bun, WSL2.
@@ -277,7 +277,7 @@ Docker, Kubernetes, AWS, Linux, Git, Postman, VS Code, Bun, WSL2.
 
 ## Education & continued learning
 
-Currently studying **AI, Data Science & Big Data at PUCRS**, **Applied AI Engineering at UNIPDS**, and **Cloud Computing Projects at Descomplica**.
+**AMD ROCm Certified Associate** and **Datadog Foundation** certified. Currently studying **AI, Data Science & Big Data at PUCRS**, **Applied AI Engineering at UNIPDS**, and **Cloud Computing Projects at Descomplica**.
 
 <details>
 <summary><strong>Academic background</strong></summary>
@@ -294,33 +294,51 @@ Currently studying **AI, Data Science & Big Data at PUCRS**, **Applied AI Engine
 </details>
 
 <details>
-<summary><strong>Certifications &amp; Anthropic coursework</strong></summary>
+<summary><strong>Certifications &amp; specialized AI training</strong></summary>
 
-**Datadog Foundation** certification, plus additional training in TypeScript, React, Node.js, NestJS, React Native, and Clean Architecture.
+### Official certifications
 
-### Completed Anthropic coursework
+| Certification | Issuer | Credential |
+| :--- | :--- | :--- |
+| **AMD ROCm Certified Associate** | AMD | [Verify badge](https://www.credly.com/badges/b4600edf-ac34-4f2b-b834-3aef351ef789/public_url) |
+| **Datadog Foundation** | Datadog | [Verify](https://learn.datadoghq.com/certificates/tcyaj6rxvv) |
 
-The links below point to course pages, not personal certificate verification pages.
+### AMD AI Academy — GPU &amp; LLM inference
 
-| Course | Curriculum |
+| Course | Credential |
 | :--- | :--- |
-| Introduction to Model Context Protocol | [Course page](https://anthropic.skilljar.com/introduction-to-model-context-protocol) |
-| Model Context Protocol: Advanced Topics | [Course page](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) |
-| Building with the Claude API | [Course page](https://anthropic.skilljar.com/claude-with-the-anthropic-api) |
-| Claude Code 101 | [Course page](https://anthropic.skilljar.com/claude-code-101) |
-| Claude Code in Action | [Course page](https://anthropic.skilljar.com/claude-code-in-action) |
-| Introduction to Subagents | [Course page](https://anthropic.skilljar.com/introduction-to-subagents) |
-| Introduction to Agent Skills | [Course page](https://anthropic.skilljar.com/introduction-to-agent-skills) |
-| Claude with Amazon Bedrock | [Course page](https://anthropic.skilljar.com/claude-in-amazon-bedrock) |
-| Claude with Google Cloud Vertex AI | [Course page](https://anthropic.skilljar.com/claude-with-google-vertex) |
-| AI Fluency: Framework & Foundations | [Course page](https://anthropic.skilljar.com/ai-fluency-framework-foundations) |
-| Claude 101 | [Course page](https://anthropic.skilljar.com/claude-101) |
-| Introduction to Claude Cowork | [Course page](https://anthropic.skilljar.com/introduction-to-claude-cowork) |
-| AI Capabilities and Limitations | [Course page](https://anthropic.skilljar.com/ai-capabilities-and-limitations) |
-| AI Fluency for Students | [Course page](https://anthropic.skilljar.com/ai-fluency-for-students) |
-| AI Fluency for Educators | [Course page](https://anthropic.skilljar.com/ai-fluency-for-educators) |
-| Teaching AI Fluency | [Course page](https://anthropic.skilljar.com/teaching-ai-fluency) |
-| AI Fluency for Nonprofits | [Course page](https://anthropic.skilljar.com/ai-fluency-for-nonprofits) |
+| GPU Optimization for LLM Inference | [Certificate](https://academy.amd.com/certs/31042/ADE53C12B63E490D9AB2E8AB88270333166289.pdf) |
+| HIP Compilation and Toolchain | [Certificate](https://academy.amd.com/certs/31042/ADE53C12B63E490D9AB2E8AB88270333166360.pdf) |
+| Debugging RDNA GPU Kernels Using ROCgdb | [Certificate](https://academy.amd.com/certs/31042/ADE53C12B63E490D9AB2E8AB88270333166364.pdf) |
+| CUDA to HIP/ROCm Platform: Concept Mapping and Migration | [Certificate](https://academy.amd.com/certs/31042/ADE53C12B63E490D9AB2E8AB88270333166362.pdf) |
+
+### Anthropic / Claude Academy (engineering track)
+
+| Course | Credential |
+| :--- | :--- |
+| Deploying Claude Enterprise with Confidence | [Verify badge](https://academy.claude.com/badges/c0f92481-c271-4582-8ed1-f2067983e918) |
+| AI Fluency for Builders | [Verify](https://academy.claude.com/verify/103a933bec591ed769ea50f430050ab1) |
+| Model Context Protocol: Advanced Topics | [Verify](https://verify.skilljar.com/c/kq45toryhnaj) |
+| Introduction to Model Context Protocol | [Verify](https://verify.skilljar.com/c/idck7jpyabje) |
+| Building with the Claude API | [Verify](https://verify.skilljar.com/c/fe5xby4w59sc) |
+| Claude Code in Action | [Verify](https://verify.skilljar.com/c/52nsoerktb6v) |
+| Claude Code 101 | [Verify](https://verify.skilljar.com/c/7h9vegc2e3zd) |
+| Introduction to Subagents | [Verify](https://verify.skilljar.com/c/pznr4k2aw6hq) |
+| Introduction to Agent Skills | [Verify](https://verify.skilljar.com/c/4hmsu6iewx7f) |
+| Claude with Amazon Bedrock | [Verify](https://verify.skilljar.com/c/kw6s5o2mwg4m) |
+| Claude with Google Cloud's Vertex AI | [Verify](https://verify.skilljar.com/c/wgxvypf45ehh) |
+
+### Hugging Face, OpenAI Academy &amp; Coursera
+
+| Program | Issuer | Credential |
+| :--- | :--- | :--- |
+| Fundamentals of MCP | Hugging Face | [Certificate](https://huggingface.co/datasets/mcp-course/certificates/resolve/main/certificates/flaviomartil/2026-10-17.png) |
+| AI Agents Fundamentals | Hugging Face | [Certificate](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/flaviomartil/2026-10-17.png) |
+| LLM Course Unit 3: Fine-tuning Language Models | Hugging Face | Completed (Oct 2026) |
+| Agents and Workflows · Get Started with Codex · Optimize AI Application Performance · Scope AI Solutions | OpenAI Academy | Completed (Oct 2026) |
+| Google AI Specialization (incl. [AI for App Building](https://www.coursera.org/account/accomplishments/verify/AI7QKJI7OJ52) &amp; [AI for App Deployment](https://www.coursera.org/account/accomplishments/verify/AUQQPPOEK8BB)) | Google / Coursera | [Verify](https://www.coursera.org/account/accomplishments/specialization/V0KQA94SFH8Z) |
+| Developing AI Applications with Python and Flask | IBM / Coursera | [Verify](https://www.coursera.org/account/accomplishments/records/1DXU0HHFYT5O) |
+| Python for Data Science, AI &amp; Development | IBM / Coursera | [Verify](https://www.coursera.org/account/accomplishments/records/U28L6PO0KZWN) |
 
 </details>
 
