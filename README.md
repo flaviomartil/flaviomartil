@@ -87,7 +87,7 @@ TensorFlow and LSTM experiments, forecasting, data processing, and automated rep
   </a>
 </p>
 
-**[personal-pin ↗](https://github.com/flaviomartil/personal-pin)** · Claude Code mod that pins Artifacts (`/artifacts`) and Remote Control (`/rc`) to your personal account while keeping inference on your active work or client session — plus optional custom inference endpoints without breaking `/rc`.
+**[personal-pin ↗](https://github.com/flaviomartil/personal-pin)** · Claude Code mod that pins Artifacts (`/artifacts`) and Remote Control (`/rc`) to your personal account while keeping inference on your active work or client session, plus optional custom inference endpoints without breaking `/rc`.
 
 **[auto-retry ↗](https://github.com/flaviomartil/auto-retry)** · Claude Code mod that waits out rate limits, exhausted usage windows, API overload, and server errors with a live countdown pane, then automatically resumes the main conversation and subagents.
 
@@ -179,7 +179,7 @@ Side-by-side A/B lab for Claude Code running two isolated terminals on the same 
 
 ### [reposhelf](https://github.com/flaviomartil/reposhelf)
 
-Local-first Manifest V3 browser extension for Chrome and Edge to save GitHub discoveries into collections with tags, search, and notes — no account, no token, no build step.
+Local-first Manifest V3 browser extension for Chrome and Edge to save GitHub discoveries into collections with tags, search, and notes. No account, no token, no build step.
 
 **Built with:** JavaScript, Chrome Extensions MV3.
 
@@ -303,7 +303,7 @@ Docker, Kubernetes, AWS, Linux, Git, Postman, VS Code, Bun, WSL2.
 | **AMD ROCm Certified Associate** | AMD | [Verify badge](https://www.credly.com/badges/b4600edf-ac34-4f2b-b834-3aef351ef789/public_url) |
 | **Datadog Foundation** | Datadog | [Verify](https://learn.datadoghq.com/certificates/tcyaj6rxvv) |
 
-### AMD AI Academy — GPU &amp; LLM inference
+### AMD AI Academy: GPU &amp; LLM inference
 
 | Course | Credential |
 | :--- | :--- |
